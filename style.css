@@ -1,0 +1,159 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Young+Serif&display=swap");
+
+:root {
+  /* colors */
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+  /* Font Families */
+  --font-young-serif: "Young Serif", serif;
+  --font-outfit: "Outfit", serif;
+
+  /* Font Weights */
+  --font-weight-regular: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Font Sizes */
+  --font-size-60: 60px;
+  --font-size-40: 40px;
+  --font-size-28: 28px;
+  --font-size-20: 20px;
+  --font-size-15: 15px;
+
+  /* Line Heights */
+  --line-height-100: 100%;
+  --line-height-150: 150%;
+
+  /* Letter Spacing */
+  --letter-spacing: 0px;
+
+  /* Spacing Scale */
+  --space-128: 128px;
+  --space-48: 48px;
+  --space-40: 40px;
+  --space-32: 32px;
+  --space-24: 24px;
+  --space-16: 16px;
+  --space-12: 12px;
+  --space-8: 8px;
+
+  font-family: "Outfit", serif;
+}
+
+/* common */
+.section-line {
+  height: 1px;
+  background-color: var(--Stone-150);
+}
+.title,
+.ingredients,
+.instruction,
+.nutrition {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-24);
+}
+
+.ingredients h3,
+.instruction h3,
+.nutrition h3 {
+  font: 400 28px/100% "Young Serif", serif;
+  letter-spacing: var(--letter-spacing);
+  color: var(--Brown-800);
+}
+
+ul,
+ol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+}
+
+li span {
+  font: 400 16px/150% "Outfit", serif;
+  letter-spacing: var(--letter-spacing);
+  color: var(--Stone-600);
+}
+
+li > span:nth-child(1) {
+  margin-right: 16px;
+}
+
+/* specific */
+
+/* title */
+.title h1 {
+  font: 400 36px/100% "Young Serif", serif;
+  letter-spacing: var(--letter-spacing);
+  color: var(--Stone-900);
+}
+
+.title p {
+  font: 400 16px/150% "Outfit", serif;
+  letter-spacing: var(--letter-spacing);
+  color: var(--Stone-600);
+}
+
+/* preparation */
+.preparation {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-16);
+  padding: var(--space-24);
+  background-color: var(--Rose-50);
+  border-radius: 12px;
+}
+
+.preparation h3 {
+  font: 600 20px/100% "Outfit", serif;
+  letter-spacing: var(--letter-spacing);
+  color: var(--Rose-800);
+}
+
+/* table */
+.nutrition-table {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-12);
+}
+
+.tr {
+  display: flex;
+  justify-content: space-between;
+  padding: var(--space-32);
+  /* gap: var(--space-32); */
+}
+
+.top-image img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-32);
+  padding: var(--space-40) var(--space-32);
+}
+
+@media (min-width: 48em) {
+  .card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-40);
+    padding: var(--space-40);
+  }
+
+  .top-image img {
+    border-radius: 12px;
+  }
+  .text-content {
+    padding: 0;
+  }
+}
