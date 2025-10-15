@@ -89,16 +89,16 @@ ol {
   flex-direction: column;
   gap: var(--space-8);
 }
-
-li span {
-  font: 400 16px/150% "Outfit", serif;
+ul li,
+ol li {
+  font: 400 17px/150% "Outfit", serif;
   letter-spacing: var(--letter-spacing);
   color: var(--Stone-600);
 }
 
-li > span:nth-child(1) {
+/* li > span:nth-child(1) {
   margin-right: 16px;
-}
+} */
 
 /* specific */
 
@@ -135,14 +135,13 @@ li > span:nth-child(1) {
 .nutrition-table {
   display: flex;
   flex-direction: column;
-  gap: var(--space-12);
+  /* gap: var(--space-12); */
 }
 
 .tr {
   display: flex;
   justify-content: space-between;
-  padding: var(--space-32);
-  /* gap: var(--space-32); */
+  padding: var(--space-12) 0;
 }
 
 .top-image img {
