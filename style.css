@@ -46,6 +46,21 @@
   font-family: "Outfit", serif;
 }
 
+body {
+  background-color: var(--Stone-100);
+}
+
+main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background-color: var(--White);
+  border-radius: 40px;
+}
+
 /* common */
 .section-line {
   height: 1px;
@@ -143,9 +158,14 @@ li > span:nth-child(1) {
 }
 
 @media (min-width: 48em) {
+  main {
+    margin: 128px 10px;
+  }
   .card {
     display: flex;
     flex-direction: column;
+
+    max-width: 736px;
     gap: var(--space-40);
     padding: var(--space-40);
   }
