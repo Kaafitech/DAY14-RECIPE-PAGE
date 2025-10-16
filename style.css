@@ -83,12 +83,33 @@ main {
   color: var(--Brown-800);
 }
 
+ul li {
+  list-style: disc inside;
+  margin-left: 8px;
+}
+
+ol li {
+  list-style: decimal inside;
+  margin-left: 8px;
+}
+
+ul li::marker,
+ol li::marker {
+  font: 700 16px/150% "Outfit", serif;
+  letter-spacing: var(--letter-spacing);
+}
+
+ol li span {
+  margin-left: 16px;
+}
+
 ul,
 ol {
   display: flex;
   flex-direction: column;
   gap: var(--space-8);
 }
+
 ul li,
 ol li {
   font: 400 17px/150% "Outfit", serif;
@@ -96,9 +117,11 @@ ol li {
   color: var(--Stone-600);
 }
 
-/* li > span:nth-child(1) {
-  margin-right: 16px;
-} */
+li > span:nth-child(1) {
+  font: 700 16px/150% "Outfit", serif;
+  letter-spacing: var(--letter-spacing);
+  /* margin-right: 16px; */
+}
 
 /* specific */
 
